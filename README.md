@@ -1,4 +1,4 @@
-# Divyanshu AI Engineer Assignment
+# Computer Vision
 
 This repository contains three computer vision and AI tasks demonstrating image processing, change detection, and document automation using Vertex AI.
 
@@ -40,8 +40,8 @@ Divyanshu_AI_Engineer_Assignment/
 
 ### 1. Clone Repository
 ```bash
-git clone <repository-url>
-cd Divyanshu_AI_Engineer_Assignment
+git clone <https://github.com/Divyanshu9382/Computer-Vision.git>
+cd Computer_vision
 ```
 
 ### 2. Install Dependencies
@@ -166,6 +166,3 @@ pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tessera
 - OpenCV installation issues → Use `pip install opencv-python opencv-contrib-python`
 - Streamlit not found → Ensure virtual environment is activated
 
-## 📝 License
-
-This project is part of an AI Engineer assignment and is intended for evaluation purposes.
