@@ -1,0 +1,15 @@
+opencv-python
+opencv-contrib-python
+numpy
+imutils
+scikit-image
+streamlit
+python-docx
+pdfplumber
+PyMuPDF
+pdf2image
+pytesseract
+requests
+python-dotenv
+Pillow
+tqdm
